@@ -248,6 +248,14 @@ h3 {
   letter-spacing: 0.01em;
 }
 
+a.pub-award {
+  text-decoration: none;
+}
+
+a.pub-award:hover {
+  text-decoration: underline;
+}
+
 /* ── Job-market callout ── */
 .callout {
   background: var(--b-bg-2);
